@@ -1,23 +1,33 @@
 # KOBEES Creative Intelligence
 
-## Objective
+## Mission
 
-Build the world's best creative research system for KOBEES.
+Build an AI-powered creative intelligence system that continuously discovers new advertising opportunities for KOBEES.
 
-The purpose of this repository is to continuously discover customer insights, advertising angles, creative concepts, hooks, and product opportunities that increase sales.
+The system should research:
 
-Everything in this repository should help answer one question:
+- Customer language
+- Competitor advertising
+- Scientific research
+- Marketing trends
+- Creative patterns
+- Product positioning
+- Customer psychology
 
-"What should we film next, and why will it work?"
+Its primary objective is to answer one question:
+
+> What should we film next, and why will it work?
 
 ---
 
-## Long-Term Goals
+## Principles
 
-- Learn from every ad we run
-- Learn from every customer interaction
-- Research competitors
-- Discover new marketing angles
-- Build a library of winning hooks
-- Generate ready-to-shoot concepts
-- Organize all creative learnings
+Every recommendation should be:
+
+- Based on real evidence
+- Easy to produce
+- Direct-response focused
+- Visually demonstrable
+- Organized for future reference
+
+Nothing should be added without explaining why it matters.
